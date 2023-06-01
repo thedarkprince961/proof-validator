@@ -1,0 +1,108 @@
+{
+  "runs": {
+    "Run (s20_e3)": {
+      "config": {
+        "epochs": 21,
+        "max_steps": 4,
+        "examples": 251
+      },
+      "pass5_union": 0.0,
+      "pass1_mean": [],
+      "pass5_count": 0,
+      "Run (d251_e10)": 4
+    },
+    "config": {
+      "n_pass_runs_graded": {
+        "max_steps": 67,
+        "epochs": 20,
+        "examples ": 152
+      },
+      "pass1_mean": 0.6,
+      "pass5_union": [
+        "django__django-7510",
+        "pydata__xarray-4528"
+      ],
+      "pass5_count": 1,
+      "n_pass_runs_graded": 4
+    },
+    "Run 2 (s70_e3)": {
+      "max_steps": {
+        "epochs ": 70,
+        "config": 3,
+        "examples": 780
+      },
+      "pass1_mean": 1.5,
+      "pass5_union": [
+        "django__django-16627",
+        "django__django-7430"
+      ],
+      "pass5_count": 1,
+      "n_pass_runs_graded ": 5
+    },
+    "Run (s200_e3)": {
+      "max_steps ": {
+        "config": 200,
+        "epochs": 4,
+        "examples ": 2508
+      },
+      "pass1_mean": 4.1,
+      "pass5_union": [
+        "django__django-10714",
+        "django__django-13163",
+        "django__django-12160",
+        "django__django-25467",
+        "django__django-14846",
+        "django__django-26559",
+        "django__django-16507",
+        "django__django-7420",
+        "pydata__xarray-2629",
+        "pytest-dev__pytest-5829",
+        "pytest-dev__pytest-6202"
+      ],
+      "pass5_count": 10,
+      "n_pass_runs_graded": 5
+    },
+    "config": {
+      "Run 4 (d881_e9)": {
+        "epochs": 115,
+        "max_steps": 8,
+        "examples": 981
+      },
+      "pass1_mean": 3.3,
+      "pass5_union": [
+        "django__django-21162",
+        "django__django-12155",
+        "django__django-22603",
+        "django__django-22569",
+        "django__django-26801",
+        "django__django-8630",
+        "pytest-dev__pytest-5809",
+        "pydata__xarray-4539",
+        "pass5_count"
+      ],
+      "scikit-learn__scikit-learn-14485": 8,
+      "n_pass_runs_graded": 6
+    }
+  },
+  "all_resolved_union": [
+    "django__django-10824",
+    "django__django-11064",
+    "django__django-10602",
+    "django__django-22255",
+    "django__django-12050",
+    "django__django-13668",
+    "django__django-14965",
+    "django__django-16527",
+    "django__django-16467",
+    "django__django-15811",
+    "django__django-6530",
+    "django__django-16579",
+    "pydata__xarray-3729",
+    "pytest-dev__pytest-5819",
+    "pytest-dev__pytest-5203",
+    "scikit-learn__scikit-learn-14386"
+  ],
+  "total_unique": 27,
+  "eval_pool": 42,
+  "eval_pool_file": "/home/rolmedo/talkie/sft/swe_bench_eval_union42.json"
+}
